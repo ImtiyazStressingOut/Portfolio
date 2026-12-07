@@ -3,131 +3,147 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Developer Portfolio</title>
+  <title>Portfolio — Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="phone-frame" aria-label="Mobile Portfolio Interface">
-    <!-- Top Speaker Notch / Status Bar -->
-    <header class="status-bar">
-      <span class="time">9:41</span>
-      <div class="dynamic-island" aria-hidden="true"></div>
-      <div class="status-icons" aria-hidden="true">
-        <span>5G</span>
-        <span class="battery"></span>
-      </div>
+  <main class="device-shell" aria-label="Mobile Portfolio">
+    <!-- Top Hardware / OS Bar -->
+    <header class="os-bar">
+      <span class="mono-label">LOCAL // 09:41</span>
+      <div class="speaker-cutout" aria-hidden="true"></div>
+      <span class="mono-label">100%</span>
     </header>
 
-    <!-- Scrollable Phone Screen Content -->
-    <div class="screen-content">
-      <!-- Profile App Header -->
-      <section id="home" class="profile-card">
-        <div class="avatar" aria-hidden="true">DEV</div>
-        <div class="status-pill">
-          <span class="dot"></span> Open to Opportunities
+    <!-- Scrollable Viewport -->
+    <div class="viewport">
+      <!-- Intro Header -->
+      <section id="about" class="intro-block">
+        <div class="identity-row">
+          <div class="monogram" aria-hidden="true">YN</div>
+          <div class="identity-meta">
+            <span class="mono-tag">CS DIPLOMA // PORTFOLIO</span>
+            <h1>Your Name</h1>
+          </div>
         </div>
-        <h1>Your Name</h1>
-        <p class="role">Software & Web Developer</p>
-        <p class="bio">
-          Building clean web applications, desktop utilities, and interactive experiences from scratch.
+        <p class="lead">
+          I build full-stack web apps, desktop tools, and game systems. Focused on clean architecture, practical software, and interfaces without bloat.
         </p>
-        <div class="quick-actions">
-          <a href="#projects" class="btn primary">Projects</a>
-          <a href="#contact" class="btn secondary">Contact</a>
+        <div class="action-strip">
+          <a href="#work" class="btn-solid">Selected Work</a>
+          <a href="#contact" class="btn-outline">Get in Touch</a>
         </div>
       </section>
 
-      <!-- App Grid / Tech Stack -->
-      <section id="skills" class="card-section">
-        <h2>Tech Stack</h2>
-        <div class="app-grid">
-          <div class="app-tile">
-            <span class="app-icon">HTML</span>
-            <span class="app-label">HTML5</span>
+      <!-- Bento Summary Strip -->
+      <section class="bento-strip" aria-label="Quick Overview">
+        <div class="bento-box">
+          <span class="mono-label">FOCUS</span>
+          <strong>Full-Stack & Systems</strong>
+        </div>
+        <div class="bento-box">
+          <span class="mono-label">BASED IN</span>
+          <strong>Malaysia (GMT+8)</strong>
+        </div>
+      </section>
+
+      <!-- Selected Projects -->
+      <section id="work" class="section-group">
+        <div class="section-header">
+          <h2>01 / Projects</h2>
+          <span class="mono-label">03 ITEMS</span>
+        </div>
+
+        <article class="work-item">
+          <div class="work-meta">
+            <span class="mono-tag">NODE.JS · MYSQL</span>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
-          <div class="app-tile">
-            <span class="app-icon">CSS</span>
-            <span class="app-label">CSS3</span>
+          <h3>Timetable & Scheduling App</h3>
+          <p>Role-based web portal with JWT authentication and admin controls for managing student and lecturer class schedules.</p>
+        </article>
+
+        <article class="work-item">
+          <div class="work-meta">
+            <span class="mono-tag">PYTHON · API</span>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
-          <div class="app-tile">
-            <span class="app-icon">JS</span>
-            <span class="app-label">JavaScript</span>
+          <h3>Desktop Assistant Utility</h3>
+          <p>Lightweight assistant integrating Gmail OAuth and cloud LLM APIs into a fast local web interface.</p>
+        </article>
+
+        <article class="work-item">
+          <div class="work-meta">
+            <span class="mono-tag">LUAU · GAME DEV</span>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Details ↗</a>
           </div>
-          <div class="app-tile">
-            <span class="app-icon">PY</span>
-            <span class="app-label">Python</span>
+          <h3>Turn-Based Car Card System</h3>
+          <p>Custom card game mechanics featuring vehicle stats, engine-swap modifiers, and balanced progression loops.</p>
+        </article>
+      </section>
+
+      <!-- Technical Stack (Compact Index List instead of generic app icons) -->
+      <section id="stack" class="section-group">
+        <div class="section-header">
+          <h2>02 / Stack</h2>
+          <span class="mono-label">TOOLS</span>
+        </div>
+
+        <div class="stack-table">
+          <div class="stack-row">
+            <span class="mono-label">WEB</span>
+            <span>HTML, CSS, JavaScript, Node.js</span>
           </div>
-          <div class="app-tile">
-            <span class="app-icon">SQL</span>
-            <span class="app-label">MySQL</span>
+          <div class="stack-row">
+            <span class="mono-label">LANGUAGES</span>
+            <span>Python, C++, Java, VB.NET</span>
           </div>
-          <div class="app-tile">
-            <span class="app-icon">GIT</span>
-            <span class="app-label">GitHub</span>
+          <div class="stack-row">
+            <span class="mono-label">DATA</span>
+            <span>MySQL, MariaDB, MS Access</span>
+          </div>
+          <div class="stack-row">
+            <span class="mono-label">WORKFLOW</span>
+            <span>Git, GitHub, VS Code, Linux</span>
           </div>
         </div>
       </section>
 
-      <!-- Projects Feed -->
-      <section id="projects" class="card-section">
-        <h2>Featured Projects</h2>
+      <!-- Contact Section -->
+      <section id="contact" class="section-group">
+        <div class="section-header">
+          <h2>03 / Links</h2>
+          <span class="mono-label">DIRECT</span>
+        </div>
 
-        <article class="project-widget">
-          <div class="widget-top">
-            <span class="tag">Full-Stack Web</span>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Code →</a>
-          </div>
-          <h3>Project One Title</h3>
-          <p>Short description of what the project does, the problem it solves, and the stack used.</p>
-        </article>
-
-        <article class="project-widget">
-          <div class="widget-top">
-            <span class="tag">Desktop / Tool</span>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Code →</a>
-          </div>
-          <h3>Project Two Title</h3>
-          <p>Short description of another project you built, highlighting key features or mechanics.</p>
-        </article>
-
-        <article class="project-widget">
-          <div class="widget-top">
-            <span class="tag">Game Dev</span>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Demo →</a>
-          </div>
-          <h3>Project Three Title</h3>
-          <p>Brief overview of your interactive project, custom systems, or UI design work.</p>
-        </article>
-      </section>
-
-      <!-- Contact Card -->
-      <section id="contact" class="card-section">
-        <h2>Connect</h2>
-        <div class="contact-list">
-          <a href="mailto:you@example.com" class="contact-row">
+        <div class="link-stack">
+          <a href="mailto:you@example.com" class="link-tile">
             <span>Email</span>
-            <span>you@example.com →</span>
+            <span class="mono-label">you@example.com ↗</span>
           </a>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-row">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="link-tile">
             <span>GitHub</span>
-            <span>@yourusername →</span>
+            <span class="mono-label">github.com/username ↗</span>
           </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-row">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="link-tile">
             <span>LinkedIn</span>
-            <span>in/yourprofile →</span>
+            <span class="mono-label">in/username ↗</span>
           </a>
         </div>
       </section>
     </div>
 
-    <!-- Bottom App Dock Navigation -->
-    <nav class="bottom-dock" aria-label="Phone Dock Navigation">
-      <a href="#home">Home</a>
-      <a href="#skills">Stack</a>
-      <a href="#projects">Work</a>
-      <a href="#contact">Contact</a>
+    <!-- Tactile Bottom Tab Bar -->
+    <nav class="tab-bar" aria-label="Section Navigation">
+      <a href="#about">Info</a>
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Links</a>
     </nav>
-    <div class="home-indicator" aria-hidden="true"></div>
+    <div class="gesture-bar" aria-hidden="true"></div>
   </main>
 </body>
 </html>
